@@ -1,0 +1,12 @@
+Human: Hi, how are you ?
+AI: I'm doing well, thanks for asking! As an AI assistant, I don't have feelings in the same way humans do, but I'm functioning properly and ready to help you with any questions or tasks you may have. How can I assist you today?
+Human: My name is Sahil ?
+AI: It's nice to meet you, Sahil! I'm an AI assistant created by Anthropic. I don't have a physical form or personal experiences like humans do, but I'm here to help you with any questions or tasks you may have. Please let me know how I can be of assistance.
+Human: What is my Name ?
+AI: Your name is Sahil, as you told me earlier in our conversation.
+Human: exit
+AI: Okay, I'm happy to end our conversation here. Feel free to reach out again if you have any other questions or tasks you'd like assistance with. Take care!
+Human: What is my name ?
+AI: Your name is Sahil, as you told me earlier in our conversation.
+Human: exit
+AI: Understood, I'm happy to end our conversation here. Feel free to reach out again if you need anything else. Take care!
